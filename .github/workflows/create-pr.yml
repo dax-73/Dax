@@ -1,0 +1,12 @@
+name: Create PR
+on:
+  workflow_dispatch:
+
+jobs:
+  create-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Create PR (placeholder)
+        run: echo "This job is a placeholder for PR actions."
